@@ -1,4 +1,5 @@
 # Exact set cover: dual-bound decision search over Python bitmasks.
+# Bounds: greedy upper bound, dual-ascent lower bound, top-r gains pruning.
 import os,sys
 sys.setrecursionlimit(10000)
 def solve_one(U,masks):
