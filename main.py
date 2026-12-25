@@ -1,3 +1,4 @@
+# Exact set cover: dual-bound decision search over Python bitmasks.
 import os,sys
 sys.setrecursionlimit(10000)
 def solve_one(U,masks):
